@@ -1,0 +1,99 @@
+body {
+    background-color: black;
+}
+
+
+#nm {
+    color: blue;
+    background-color: yellow;
+}
+
+.nm2 {
+    color: red;
+    background-color: burlywood;
+}
+
+#co {
+    color: aqua;
+    background-color: blueviolet;
+}
+
+#sum {
+    color: crimson;
+    background-color: darkblue;
+}
+
+.ed {
+    color: darkred;
+    background-color: salmon;
+}
+
+#edu {
+    color: forestgreen;
+    background-color: lime;
+}
+
+#edu1 {
+    color: chocolate;
+    background-color: darkgreen;
+}
+
+.ts {
+    color: orange;
+    background-color: orchid;
+}
+
+#t3 {
+    color: coral;
+    background-color: blue;
+}
+
+.cer {
+    color: antiquewhite;
+    background-color: forestgreen;
+}
+
+#c1 {
+    color: chartreuse;
+    background-color: darkgreen;
+}
+
+.ps {
+    color: darkviolet;
+    background-color: orange;
+}
+
+.int {
+    color: palegreen;
+    background-color: violet;
+}
+
+.is {
+    color: palegreen;
+    background-color: violet;
+}
+
+#hob {
+    color: darkcyan;
+    background-color: green;
+}
+
+#pw {
+    color: darkred;
+    background-color: indigo;
+}
+
+#sas {
+    color: dodgerblue;
+    background-color: darkorange;
+}
+
+#om {
+    color: goldenrod;
+    background-color: gold;
+}
+
+#dm {
+    color: darkgoldenrod;
+    background-color: steelblue;
+}
